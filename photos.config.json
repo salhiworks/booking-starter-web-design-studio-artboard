@@ -1,0 +1,86 @@
+{
+  "photos": [
+    {
+      "name": "pot",
+      "master": "pot",
+      "ratio": "2123:1429",
+      "width": 1600,
+      "widths": [480, 800, 1200, 1600],
+      "alpha": true,
+      "quality": 58
+    },
+    {
+      "name": "pots-row",
+      "master": "pots-row",
+      "ratio": "16:9",
+      "width": 2600,
+      "widths": [800, 1400, 2000, 2600],
+      "quality": 50
+    },
+    {
+      "name": "hut",
+      "master": "hut",
+      "ratio": "16:9",
+      "width": 2400,
+      "widths": [900, 1500, 2400],
+      "quality": 50
+    },
+    {
+      "name": "hut-tall",
+      "master": "hut",
+      "ratio": "4:5",
+      "width": 1080,
+      "widths": [480, 800, 1080],
+      "position": "east",
+      "quality": 52
+    },
+    {
+      "name": "shelf-full",
+      "master": "shelf-full",
+      "ratio": "3:4",
+      "width": 1000,
+      "widths": [480, 800, 1000],
+      "quality": 48
+    },
+    {
+      "name": "shelf-half",
+      "master": "shelf-half",
+      "ratio": "3:4",
+      "width": 1000,
+      "widths": [480, 800, 1000],
+      "quality": 48
+    },
+    {
+      "name": "shelf-empty",
+      "master": "shelf-empty",
+      "ratio": "3:4",
+      "width": 1000,
+      "widths": [480, 800, 1000],
+      "quality": 48
+    },
+    {
+      "name": "nudge",
+      "master": "nudge",
+      "ratio": "3:2",
+      "width": 2000,
+      "widths": [640, 1000, 1500, 2000],
+      "quality": 50
+    },
+    {
+      "name": "call",
+      "master": "call",
+      "ratio": "16:9",
+      "width": 2400,
+      "widths": [900, 1500, 2400],
+      "quality": 48
+    },
+    {
+      "name": "studio",
+      "master": "studio",
+      "ratio": "4:5",
+      "width": 1300,
+      "widths": [480, 800, 1300],
+      "quality": 50
+    }
+  ]
+}

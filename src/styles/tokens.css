@@ -1,0 +1,78 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page: a drawing table, the paper on it, ink, and one colour (the owner's) */
+  --canvas: #e6e6e3;
+  --white: #ffffff;
+  --paper: var(--canvas);
+  --raised: var(--white);
+  --ink: #101010;
+  --soft: #2f2f2d; /* reading text */
+  --muted: #5c5c58; /* small text: 5.4:1 on --canvas */
+  --line: #c9c9c4;
+  --dark: #101010;
+  --on-dark: #f4f4f1;
+  --on-dark-muted: #a9a9a4;
+  --danger: #b3261e;
+  --guide: #0a5fe0; /* only what a drawing tool draws: outlines, corners, measurements */
+  --sketch: #767676;
+
+  --accent: #c8ff2e;
+  --on-accent: #101010;
+  --accent-ink: #56700a;
+  --accent-light: #c8ff2e;
+
+  /* Type */
+  --font-display: 'Geist Variable', system-ui, sans-serif;
+  --font-text: 'Geist Variable', system-ui, sans-serif;
+  --font-label: 'Geist Variable', system-ui, sans-serif;
+  --font-mono: 'Fragment Mono', ui-monospace, Menlo, monospace;
+  --tight: -0.055em;
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 2.6vw, 3rem);
+  --gap: clamp(5.5rem, 11vw, 10rem); /* between sections */
+  --bar: 4.5rem;
+  --screen: 100svh;
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--white);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #7d7d79; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 26%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--accent);
+  --bk-head-ink: var(--on-accent);
+  --bk-head-line: transparent;
+  --bk-summary-bg: var(--canvas);
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: var(--bk-line);
+  --bk-veil: rgb(16 16 16 / 0.55);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 620;
+  --bk-title-tracking: -0.045em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-mono);
+  --bk-label-weight: 400;
+  --bk-label-size: 0.75rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+/* The demo's own bar covers the foot of the window: the first screen ends above it. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
+@media (max-width: 767px) { :root { --bar: 4rem; } }
