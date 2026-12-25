@@ -537,3 +537,37 @@ a:hover > .mark > .mark__last { transform: none; }
     border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' fill='%23fff' stroke='%230a5fe0' stroke-width='2'%3E%3Cpath fill='none' d='M6 6h24v24H6z'/%3E%3Cpath d='M1 1h10v10H1zM25 1h10v10H25zM25 25h10v10H25zM1 25h10v10H1z'/%3E%3C/svg%3E") 12 / 12px stretch;
   }
 }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .top {
+    height: auto;
+    min-height: var(--bar);
+  }
+
+  .bar {
+    grid-template-columns: minmax(min-content, 1fr) auto auto;
+    height: auto;
+    min-height: var(--bar);
+  }
+
+  .bar__name {
+    flex-shrink: 1000;
+    min-width: min-content;
+    margin-block: 0.375rem;
+  }
+
+  .bar__name .mark {
+    flex-shrink: 1000;
+    min-width: min-content;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+/* The strip a taller header leaves above the hero takes the hero's color. */
+@media (max-width: 767.98px) {
+  #root:has(.stage:not([data-stage='sketch'])) {
+    background: linear-gradient(var(--accent) 8rem, transparent 0);
+  }
+}
