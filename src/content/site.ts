@@ -19,7 +19,7 @@ export const siteContent = defineSiteContent({
       label: 'Brand',
       description: 'Your name or logo and your colour.',
       fields: [
-        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header. Its last letter is always a little out of line.', default: 'Studio Nudge', maxLength: 24, required: true },
+        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header. Its last letter is always a little out of line.', default: 'Studio Nudge', maxLength: 40, required: true },
         { type: 'image', id: 'brand.logo', label: 'Logo', help: 'Optional. Replaces the name in the header.', default: null, aspectRatio: 4 },
         { type: 'color', id: 'brand.accent', label: 'Brand colour', help: 'The first screen, buttons and highlights. Text on it is chosen for you.', default: '#c8ff2e' },
       ],

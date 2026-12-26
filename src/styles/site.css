@@ -571,3 +571,17 @@ a:hover > .mark > .mark__last { transform: none; }
     background: linear-gradient(var(--accent) 8rem, transparent 0);
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .bar__name .mark { line-height: 1.1; }
+[data-name='long'] .bar__name .mark { font-size: clamp(0.9375rem, 4.98vw, 1.1875rem); }
+[data-name] .foot__name .mark { white-space: normal; text-wrap: balance; line-height: 1; }
+@media (min-width: 768px) {
+  [data-name] .bar__name { flex-shrink: 1000; min-width: min-content; }
+  [data-name] .bar__name .mark { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  [data-name='long'] .bar__name .mark { font-size: 1.15625rem; }
+}
+/* The large name at the end of the page takes as many lines as it needs, each as wide as the screen allows. */
+[data-name] .foot__name { white-space: normal; overflow-wrap: normal; text-wrap: balance; line-height: 1; }
+[data-name='medium'] .foot__name { font-size: min(12.8vw, 9.45rem); }
+[data-name='long'] .foot__name { font-size: min(10.6vw, 7rem); }
